@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import InputComponent from "../../components/Inputcomponent.jsx";
+import InputComponent from "../../components/InputComponent.jsx";
 import ButtonComponent from "../../components/ButtonComponent";
 import { login } from "./LoginRepository";
 import { salvarSessao } from "../../services/AuthService";

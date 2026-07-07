@@ -11,11 +11,11 @@ import {
   enviarMensagemSocket,
   desconectarWebSocket,
 } from "../../services/AxiosSocket.js";
-import { arquivoParaBase64 } from "../../helpers/FormatHelper";
+import { arquivoParaBase64 } from "../../helpers/FormatHelper.js";
 import { useAuth } from "../../contexts/AuthContext";
 import { useErro } from "../../contexts/ErrorContext";
 import "./chat.css";
-import ChatTypingIndicator from "./components/ChatTypingIndicator";
+import ChatTypingIndicator from "./components/ChattypingIndicator.jsx";
 
 export function Chat() {
   const [chats, setChats] = useState([]);
