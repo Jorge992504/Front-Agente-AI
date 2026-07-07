@@ -10,7 +10,7 @@ import { AITypes } from "./pages/ia_type/AITypes.jsx";
 import { AuthProvider } from "./contexts/AuthContext.jsx";
 import { ErrorProvider } from "./contexts/ErrorContext.jsx";
 import ProtectedRoute from "../src/routers/Protectedroute.jsx";
-import { PagamentoRetorno } from "./pages/pagamento/Pagamentoretorno.jsx";
+import { PagamentoRetorno } from "./pages/pagamento/PagamentoRetorno.jsx";
 import { Chat } from "./pages/chat/chat.jsx";
 
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
