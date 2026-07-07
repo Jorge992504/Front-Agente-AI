@@ -1,0 +1,31 @@
+.pagamento-retorno-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  padding: 20px;
+}
+
+.pagamento-retorno-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.pagamento-retorno-card h1 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.pagamento-retorno-card p {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  margin: 0 0 24px;
+  line-height: 1.5;
+}

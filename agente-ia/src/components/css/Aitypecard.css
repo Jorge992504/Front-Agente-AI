@@ -1,0 +1,43 @@
+.ai-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    transform 0.15s;
+  text-align: center;
+}
+
+.ai-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.ai-card-selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.ai-card-disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ai-card-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.ai-card h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.ai-card p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}

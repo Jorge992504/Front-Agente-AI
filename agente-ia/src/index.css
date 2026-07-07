@@ -1,0 +1,70 @@
+:root {
+  /* Paleta principal - tema "IA" (azul profundo + violeta), troque aqui quando quiser */
+  --color-bg: #0f1117;
+  --color-bg-secondary: #161923;
+  --color-bg-tertiary: #1e2230;
+  --color-surface: #1a1d29;
+  --color-surface-hover: #232736;
+
+  --color-primary: #6d5bff;
+  --color-primary-hover: #7f6dff;
+  --color-primary-soft: rgba(109, 91, 255, 0.15);
+
+  --color-accent: #22d3ee;
+  --color-accent-soft: rgba(34, 211, 238, 0.15);
+
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+  --color-error-bg: rgba(248, 113, 113, 0.12);
+
+  --color-text: #eef0f7;
+  --color-text-secondary: #a3a8bd;
+  --color-text-muted: #6b7086;
+
+  --color-border: #2a2e3f;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+
+  --font-main: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
