@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import AITypeCard from "../../components/Aitypecard.jsx";
 import ButtonComponent from "../../components/ButtonComponent.jsx";
-import LoadingSpinner from "../../components/Loadingspinner.jsx";
+import LoadingSpinner from "../../components/LoadingSpinner.jsx";
 import { buscarTiposIA, salvarTiposIA } from "./AITypesRepository.js";
 import { useAuth } from "../../contexts/AuthContext.jsx";
 import { useErro } from "../../contexts/ErrorContext.jsx";

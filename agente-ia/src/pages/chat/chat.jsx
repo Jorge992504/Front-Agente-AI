@@ -4,7 +4,7 @@ import ChatSidebar from "./components/ChatSidebar";
 import ChatMessage from "./components/ChatMessage";
 import ChatInput from "./components/ChatInput";
 import NewChatModal from "./components/NewChatModal";
-import LoadingSpinner from "../../components/LoadingSpinner";
+import LoadingSpinner from "../../components/LoadingSpinner.jsx";
 import { buscarChats, buscarMensagens, criarChat } from "./ChatRepository";
 import {
   conectarWebSocket,
