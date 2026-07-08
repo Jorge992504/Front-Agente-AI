@@ -7,7 +7,7 @@ import { buscarTiposIA, salvarTiposIA } from "./AITypesRepository.js";
 import { useAuth } from "../../contexts/AuthContext.jsx";
 import { useErro } from "../../contexts/ErrorContext.jsx";
 import { limiteIA } from "../../helpers/Planohelper.js";
-import "../ia_type/AITypes.css";
+import "./AItypes.css";
 
 export function AITypes() {
   const [tipos, setTipos] = useState([]);
