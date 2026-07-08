@@ -21,3 +21,11 @@
   gap: 10px;
   padding: 20px;
 }
+
+@media (max-width: 480px) {
+  .ai-types-grid {
+    grid-template-columns: 1fr;
+    width: 100%;
+    padding: 16px;
+  }
+}

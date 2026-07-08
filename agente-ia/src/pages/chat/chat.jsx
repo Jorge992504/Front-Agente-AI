@@ -26,6 +26,7 @@ export function Chat() {
   const [enviando, setEnviando] = useState(false);
   const [conectado, setConectado] = useState(false);
   const [modalNovoChatAberto, setModalNovoChatAberto] = useState(false);
+  const [sidebarAberta, setSidebarAberta] = useState(false); // controla o drawer no mobile
 
   const { usuario, logout } = useAuth();
   const { mostrarErro } = useErro();
@@ -83,6 +84,7 @@ export function Chat() {
   async function selecionarChat(chat) {
     setChatAtivo(chat);
     setCarregandoMensagens(true);
+    setSidebarAberta(false); // fecha o drawer no mobile ao escolher um chat
     try {
       const data = await buscarMensagens(chat.id);
       setMensagens(data);
@@ -116,6 +118,7 @@ export function Chat() {
       setChats((prev) => [novoChat, ...prev]);
       setMensagens([]);
       setChatAtivo(novoChat);
+      setSidebarAberta(false); // fecha o drawer no mobile ao criar um chat
     } catch (err) {
       mostrarErro(err);
     } finally {
@@ -132,7 +135,6 @@ export function Chat() {
       const arquivoBase64 = arquivo ? await arquivoParaBase64(arquivo) : null;
       const audioBase64 = audio ? await arquivoParaBase64(audio) : null;
 
-      // Mostra a mensagem do usuário otimisticamente na tela
       setMensagens((prev) => [
         ...prev,
         {
@@ -182,17 +184,33 @@ export function Chat() {
         onAbrirPlanos={() => navigate("/planos")}
         usuario={usuario}
         onLogout={logout}
+        aberta={sidebarAberta}
+        onFechar={() => setSidebarAberta(false)}
       />
 
       <div className="chat-main">
         {!chatAtivo ? (
           <div className="chat-empty-state">
+            <button
+              className="chat-menu-btn chat-menu-btn-empty"
+              onClick={() => setSidebarAberta(true)}
+              title="Abrir menu"
+            >
+              ☰
+            </button>
             <h2>Nenhuma conversa selecionada</h2>
             <p>Clique em "Novo chat" para começar a conversar com sua IA.</p>
           </div>
         ) : (
           <>
             <header className="chat-main-header">
+              <button
+                className="chat-menu-btn"
+                onClick={() => setSidebarAberta(true)}
+                title="Abrir menu"
+              >
+                ☰
+              </button>
               <h2>{chatAtivo.titulo || chatAtivo.nomeTipoIA}</h2>
               <span
                 className={`chat-status ${conectado ? "chat-status-online" : "chat-status-offline"}`}

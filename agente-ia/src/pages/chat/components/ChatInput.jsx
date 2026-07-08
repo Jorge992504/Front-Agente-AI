@@ -3,7 +3,7 @@ import {
   permiteFoto,
   permiteArquivo,
   permiteAudio,
-} from "../../../helpers/PlanoHelper";
+} from "../../../helpers/Planohelper.js";
 import "./ChatInput.css";
 
 export default function ChatInput({ idPlano, onEnviar, enviando }) {

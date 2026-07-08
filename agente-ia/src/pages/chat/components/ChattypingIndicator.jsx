@@ -1,4 +1,4 @@
-import "./ChatTypingIndicator.css";
+import "./ChattypingIndicator.css";
 
 export default function ChatTypingIndicator() {
   return (
