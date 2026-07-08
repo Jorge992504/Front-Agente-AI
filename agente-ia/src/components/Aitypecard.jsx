@@ -1,4 +1,4 @@
-import "./css/Aitypecard.css";
+import "./css/AitypeCard.css";
 
 export default function AITypeCard({
   tipo,
