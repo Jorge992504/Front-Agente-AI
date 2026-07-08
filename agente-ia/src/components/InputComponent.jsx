@@ -1,4 +1,4 @@
-import "./css/InputComponent.css";
+import "../components/css/InputComponent.css";
 
 export default function InputComponent({
   label,
